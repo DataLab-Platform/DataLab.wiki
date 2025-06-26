@@ -36,6 +36,6 @@ This work is funded by the NLnet Foundation and aims to:
 - Prepare the ground for future extensions (e.g. web frontend).
 
 📄 For details on progress and deliverables, see:
-- [Task 1 – Core Architecture Redesign](https://github.com/DataLab-Platform/DataLab/wiki/Task-1-Core-Architecture-Redesign)
+- [Task 1 – Core Architecture Redesign](https://github.com/DataLab-Platform/DataLab/wiki/Task-1-%E2%80%93-Core-Architecture-Redesign-(NLnet))
 - *(Other tasks will be listed as the project advances)*
 
