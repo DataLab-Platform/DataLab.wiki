@@ -33,7 +33,7 @@ All previously embedded logic in `cdl` now delegates to `sigima_`.
 - [`feature/sigima` branch](https://github.com/DataLab-Platform/DataLab/tree/feature/sigima) – development branch
 - [Merge commit](https://github.com/DataLab-Platform/DataLab/commit/bf2894fbd76e70970ce0ed9e92ec876e9945b3ca)
 - [`develop` branch](https://github.com/DataLab-Platform/DataLab/tree/develop) – merged result
-- Migration tracked in [`sigima_/__init__.py`](https://github.com/DataLab-Platform/DataLab/blob/develop/cdl/sigima_/__init__.py)
+- Migration tracked in [`sigima_/__init__.py`](https://github.com/DataLab-Platform/DataLab/blob/d59f7ea440f2304f17b0846d3ed8ab1964b3d5f5/sigima_/__init__.py)
 
 ## Next steps
 
