@@ -1,5 +1,3 @@
-# Task 1 – Core Architecture Redesign (NLnet)
-
 This page documents the results of Task 1 of the NLnet-funded DataLab refactoring project.
 
 ## Summary
