@@ -4,19 +4,29 @@ This page documents the results of Task 1 of the NLnet-funded DataLab refactorin
 
 This task focused on decoupling the computation engine, object model, and I/O layer from the existing DataLab application (`cdl` module), in order to prepare a standalone processing library.
 
-## Milestones Achieved
+## Milestone Status
 
 ### ✅ 1a. Decouple core data model and computational functions
-All signal/image computation logic has been migrated from `cdl` to the new `sigima_` module.
+All core signal/image processing features have been migrated from the `cdl` module to a new internal module named `sigima_`, which is fully independent from GUI-related logic.
 
-### ✅ 1b. Decouple I/O features (excluding HDF5)
-File I/O operations were extracted from the application logic and are now isolated inside `sigima_`.
+### 🟡 1b. Decouple I/O features (excluding HDF5)
+Basic I/O functions have been successfully extracted to `sigima_`, but the I/O plugin system from `cdl.plugins` is still pending migration.
 
-### ✅ 1c. Redesign the API for the new core library
-`sigima_` defines new signal/image objects and transformations, independent from UI or app layers.
+➡️ Remaining action:
+- Implement a flexible I/O plugin architecture within `sigima_`, similar to the one in `cdl`.
 
-### ✅ 1d. Refactor the application layer
-The `cdl` module was updated to consume `sigima_` instead of relying on embedded logic.
+### 🚧 1c. Redesign the API for the new core library
+The API redesign is underway. A new object model for signals and images is in place, but still relies on some shared infrastructure from the `cdl` package.
+
+➡️ Remaining actions (as listed in `sigima_/__init__.py`):
+- Remove all dependencies on `cdl`
+- Remove all references to `Conf` (if no longer needed)
+- Evaluate setting a minimum NumPy version to enable advanced type hints
+- Clarify the role of the `PREFIX` attribute in `BaseObj`
+
+### ✅ 1d. Refactor the application layer to integrate the new core
+The `cdl` package has been updated to use `sigima_` as its processing backend.  
+All previously embedded logic in `cdl` now delegates to `sigima_`.
 
 ## Code References
 
@@ -31,5 +41,3 @@ The `cdl` module was updated to consume `sigima_` instead of relying on embedded
 - Rename `cdl` to `datalab`, and `cdl` package to `datalab-platform`
 - Move tests and documentation
 - Implement plugin systems in `sigima`
-
-This completes the deliverables of Task 1.
