@@ -50,3 +50,4 @@ For details on progress and deliverables, see the following reports:
 | Report | Date | Description |
 | ------- | ---- | ----------- |
 | 📄 [DCAR Report #1](https://github.com/DataLab-Platform/DataLab/wiki/DCAR-Report-%231-%E2%80%90-2025%E2%80%9006%E2%80%9026) | 2025-06-26 | Initial report on the core architecture redesign project. |
+| 📄 [DCAR Report #2](https://github.com/DataLab-Platform/DataLab/wiki/DCAR-Report-%232-%E2%80%90-2025%E2%80%9007%E2%80%9029) | 2025-07-29 | Progress report on the core architecture redesign project. |
