@@ -37,7 +37,7 @@ The main goal of the project is to refactor and decouple DataLab's core data mod
   </tr>
 </table>
 
-### Project Status
+### Project Status: Completed ✅
 
 This work aims to:
 
@@ -45,9 +45,12 @@ This work aims to:
 - Enable usage of DataLab's computational features without the GUI,
 - Prepare the ground for future extensions (e.g. web frontend).
 
-For details on progress and deliverables, see the following reports:
+For details on deliverables, see the following reports:
 
 | Report | Date | Description |
 | ------- | ---- | ----------- |
 | 📄 [DCAR Report #1](https://github.com/DataLab-Platform/DataLab/wiki/DCAR-Report-%231-%E2%80%90-2025%E2%80%9006%E2%80%9026) | 2025-06-26 | Initial report on the core architecture redesign project. |
 | 📄 [DCAR Report #2](https://github.com/DataLab-Platform/DataLab/wiki/DCAR-Report-%232-%E2%80%90-2025%E2%80%9007%E2%80%9029) | 2025-07-29 | Progress report on the core architecture redesign project. |
+| 📄 [DCAR Report #3](DCAR-Report-%233---2025-12-15.md) | 2025-12-15 | Final report on the core architecture redesign project. |
+
+> ℹ️ The DCAR project has been successfully completed with the release of Sigima V1.0.0 and DataLab V1.0.0 in late 2025.
