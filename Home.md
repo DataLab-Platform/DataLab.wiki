@@ -26,18 +26,18 @@ For more information, please visit the [official website](https://datalab-platfo
 
 ## DataLab Core Architecture Redesign (DCAR)
 
-### Project Overview
+### DCAR Project Overview
 
 The main goal of the project is to refactor and decouple DataLab's core data model and computational functions from its utilities and user interface. This will result in a modular library named `Sigima`, which will serve as the computational backbone for the application layer. The refactoring will support scalability, improved integration into external workflows, and set the stage for long-term sustainability and feature growth (e.g., web-based frontends).
 
 <table>
   <tr>
-    <td><img src="https://nlnet.nl/logo/banner.svg" alt="NLnet logo" height="30" width="140"/></td>
+    <td><img src="https://nlnet.nl/logo/banner.svg" alt="NLnet logo" height="30"/></td>
     <td>This is called the <b>DataLab Core Architecture Redesign (DCAR)</b> project, and it is funded by the NLnet Foundation as part of the NGI0 Commons Fund.</td>
   </tr>
 </table>
 
-### Project Status: Completed ✅
+### DCAR Project Status: Completed ✅
 
 This work aims to:
 
@@ -54,3 +54,36 @@ For details on deliverables, see the following reports:
 | 📄 [DCAR Report #3](DCAR-Report-%233---2025-12-15.md) | 2025-12-15 | Final report on the core architecture redesign project. |
 
 > ℹ️ The DCAR project has been successfully completed with the release of Sigima V1.0.0 and DataLab V1.0.0 in late 2025.
+
+---
+
+## DataLab Experimental Web Interface (DEW)
+
+### DEW Project Overview
+
+The DEW project delivers a **browser-native reimplementation** of DataLab. The full application — signals, images, ROIs, processings, fits, plugins, macros, notebooks, HDF5 I/O — runs locally inside the browser tab through [Pyodide](https://pyodide.org/) (CPython compiled to WebAssembly), with [Sigima](https://github.com/DataLab-Platform/Sigima) as the computation engine and a custom React + TypeScript UI modelled on the desktop Qt application. No install, no account, no upload: data never leaves the user's machine.
+
+The project is structured around three tasks:
+
+1. **Web Frontend Prototype** — feature-rich browser-native DataLab.
+2. **Snapshot Sync Server** — lightweight FastAPI registry of immutable workspace snapshots for asynchronous collaboration.
+3. **Accessibility and Security** — WCAG-driven accessibility improvements and a security hardening pass.
+
+<table>
+  <tr>
+    <td><img src="https://nlnet.nl/logo/banner.svg" alt="NLnet logo" height="30"/></td>
+    <td>The <b>DataLab Experimental Web Interface (DEW)</b> project is funded by the NLnet Foundation as part of the NGI0 Commons Fund.</td>
+  </tr>
+</table>
+
+### DEW Project Status: In progress 🚧
+
+- 🚀 Live demo: <https://datalab-platform.com/web/>
+- 💻 Repository: <https://github.com/DataLab-Platform/web>
+
+For details on deliverables, see the following reports and decision records:
+
+| Document | Date | Description |
+| -------- | ---- | ----------- |
+| 📄 [DEW Report #1](DEW-Report-%231-%E2%80%90-2026%E2%80%9005%E2%80%9014.md) | 2026-05-14 | First progress report — Task 1 (Web Frontend Prototype). |
+| 📐 [DEW-ADR-001 — Browser-Native Frontend Architecture](DEW-ADR-001-%E2%80%90-Browser-Native-Frontend-Architecture.md) | 2026-05-14 | Architecture Decision Record consolidating the React + TS / Pyodide / Sigima stack and comparing the alternatives considered (JupyterLite, Panel/Dash/Solara, server-connected SPA). |
