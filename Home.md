@@ -22,6 +22,11 @@ For more information, please visit the [official website](https://datalab-platfo
 - Talk: [DataLab: Bridging Scientific and Industrial Worlds for Advanced Signal and Image Processing](https://pretalx.com/pydata-paris-2024/talk/WTDVCC/)
 - [Video](https://pretalx.com/redirect/?url=https%3A//www.youtube.com/watch%3Fv%3Dyn1bR-BVfn8%26list%3DPLGVZCDnMOq0pKya8gksd00ennKuyoH7v7%26index%3D37%3Aab8U3tel_eE85L2xyjVCf11WB7kT9102kgY0FlQmSuY)
 
+### <img src="https://euroscipy.org/static/euroscipy.webp" alt="EuroSciPy logo" height="25"/> DataLab at EuroSciPy 2026
+
+- Talk: [Automatic Reconstruction of X-ray Scenes with Python and DataLab](https://pretalx.com/euroscipy-2026/talk/E3X9EX/)
+- [Slides](https://github.com/DataLab-Platform/DataLab/wiki/DataLab-Talk_EuroSciPy2026-static.pdf)
+
 ---
 
 ## DataLab Core Architecture Redesign (DCAR)
