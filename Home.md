@@ -71,7 +71,7 @@ The DEW project delivers a **browser-native reimplementation** of DataLab. The f
 The project is structured around three tasks:
 
 1. **Web Frontend Prototype** — feature-rich browser-native DataLab. ✅ *Completed (Report #2, 2026-06-26)*
-2. **Snapshot Sync Server** — lightweight FastAPI registry of immutable workspace snapshots for asynchronous collaboration.
+2. **Local-First Scientific Workspace Exchange** (formerly *Snapshot Sync Server*) — shared provenance in DataLab Desktop and DataLab-Web, open workspace capsules (RO-Crate), the independent DataLab-Capsule toolkit and an optional registry. ✅ *Completed (Report #3, 2026-10-20)*
 3. **Accessibility and Security** — WCAG-driven accessibility improvements and a security hardening pass.
 
 <table>
@@ -85,6 +85,8 @@ The project is structured around three tasks:
 
 - 🚀 Live demo: <https://datalab-platform.com/web/>
 - 💻 Repository: <https://github.com/DataLab-Platform/web>
+- 📦 DataLab-Capsule: <https://github.com/DataLab-Platform/DataLab-Capsule>
+- 📐 Capsule profile 0.1: <https://datalab-platform.com/capsule/0.1/>
 
 For details on deliverables, see the following reports and decision records:
 
@@ -92,5 +94,6 @@ For details on deliverables, see the following reports and decision records:
 | -------- | ---- | ----------- |
 | 📄 [DEW Report #1](https://github.com/DataLab-Platform/DataLab/wiki/DEW-Report-%231-%E2%80%90-2026%E2%80%9005%E2%80%9014) | 2026-05-14 | First progress report — Task 1 milestones 1a–1g delivered. |
 | 📄 [DEW Report #2](https://github.com/DataLab-Platform/DataLab/wiki/DEW-Report-%232-%E2%80%90-2026%E2%80%9006%E2%80%9026) | 2026-06-26 | Second progress report — milestones 1h (performance, off-thread runtime, interruptible batch processing) and 1i (internationalisation + French) delivered; Task 1 fully complete. |
+| 📄 [DEW Report #3](https://github.com/DataLab-Platform/DataLab/wiki/DEW-Report-%233-%E2%80%90-2026%E2%80%9010%E2%80%9020) | 2026-10-20 | Final report on Task 2 — shared provenance and bounded replay in both editions, capsule profile 0.1, DataLab-Capsule 0.1.0, optional registry, DataLab-Web 0.10.0 exchange interface and final validation with the published packages; Task 2 fully complete. |
 | 📐 [DEW-ADR-001 — Browser-Native Frontend Architecture](https://github.com/DataLab-Platform/DataLab/wiki/DEW-ADR-001-%E2%80%90-Browser-Native-Frontend-Architecture) | 2026-05-14 | Architecture Decision Record consolidating the React + TS / Pyodide / Sigima stack and comparing the alternatives considered (JupyterLite, Panel/Dash/Solara, server-connected SPA). |
 | 📐 [DEW-ADR-002 — Off-Thread Runtime and On-Disk Storage](https://github.com/DataLab-Platform/DataLab/wiki/DEW-ADR-002-%E2%80%90-Off-Thread-Runtime-and-On-Disk-Storage) | 2026-06-07 | Architecture Decision Record adopting a worker-hosted runtime (the **default** since Report #2) behind a `RuntimeApi` façade, with OPFS on-disk array spill to lift the ~2 GB wasm32 memory ceiling, and batch-level cooperative cancellation as the static-hosting-safe interruptibility model. |
